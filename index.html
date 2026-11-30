@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danabek Z. | Web Developer</title>
+  <meta name="description" content="Danabek Z., web developer and Computer Engineering student. I build simple, clean websites for small businesses with HTML, CSS and JavaScript.">
+  <!-- og: tags control the preview card when the link is shared (Telegram, LinkedIn, Upwork messages) -->
+  <meta property="og:title" content="Danabek Z. | Web Developer">
+  <meta property="og:description" content="Simple, clean websites for small businesses.">
+  <meta property="og:image" content="https://calvary67.github.io/img/coffee.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Lets keyboard users jump over the menu straight to the content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Danabek Z.</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#process">How I work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+      <div class="hero-inner">
+        <p class="label">Web developer · Aktobe, Kazakhstan</p>
+        <h1>I build simple, clean websites for small businesses.</h1>
+        <p class="hero-text">
+          I'm a second-year Computer Engineering student at Heriot-Watt University.
+          I write plain HTML, CSS and JavaScript, so your site loads fast and is easy to change later.
+        </p>
+        <div class="hero-buttons">
+          <a href="#work" class="btn btn-main">See my work</a>
+          <a href="https://github.com/calvary67" class="btn btn-ghost">My GitHub</a>
+        </div>
+      </div>
+
+      <!-- A small "code editor" with a real rule from the coffee shop site (style.css).
+           aria-hidden: screen readers skip it, it is only decoration. -->
+      <div class="editor" aria-hidden="true">
+        <div class="editor-bar"><i></i><i></i><i></i><span>coffee-demo/style.css</span></div>
+<pre><code><span class="c">/* Cards grid: columns wrap by themselves */</span>
+<span class="s">.grid</span> {
+  <span class="p">display</span>: grid;
+  <span class="p">grid-template-columns</span>:
+    repeat(auto-fit, minmax(<span class="n">220px</span>, 1fr));
+  <span class="p">gap</span>: <span class="n">20px</span>;
+}
+
+<span class="c">/* Phones: hide the menu behind a button */</span>
+<span class="k">@media</span> (max-width: <span class="n">700px</span>) {
+  <span class="s">.nav-toggle</span> { <span class="p">display</span>: block; }
+}</code></pre>
+      </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="work">
+      <div class="container">
+        <h2>My work</h2>
+        <p class="section-intro">Three projects I built. Click a picture to open the live version.</p>
+
+        <div class="projects">
+
+          <article class="project">
+            <!-- "browser" div draws a small browser window around the screenshot -->
+            <a class="browser" href="https://calvary67.github.io/coffee-demo/">
+              <span class="browser-bar"><i></i><i></i><i></i></span>
+              <img src="img/coffee.jpg" alt="Home page of the Morning Pour coffee shop website" width="800" height="506" loading="lazy">
+            </a>
+            <div class="project-body">
+              <h3>Morning Pour: coffee shop website</h3>
+              <p>A 4-page site for a made-up coffee shop: home, menu, about and contact. It works on phones, has a burger menu and a simple contact form.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a href="https://calvary67.github.io/coffee-demo/">Live site</a>
+                <a href="https://github.com/calvary67/coffee-demo">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="browser" href="https://calvary67.github.io/chess-duel/">
+              <span class="browser-bar"><i></i><i></i><i></i></span>
+              <img src="img/chess.jpg" alt="Chess board in the Chess Duel web app" width="800" height="500" loading="lazy">
+            </a>
+            <div class="project-body">
+              <h3>Chess Duel: chess with a friend by link</h3>
+              <p>Create a game, send the link and play in the browser. Moves are checked by the chess rules, and the host has clocks and an undo button. Players connect over MQTT and WebSockets, so it needs no own server. The interface is in Russian.</p>
+              <ul class="tags"><li>JavaScript</li><li>chess.js</li><li>MQTT</li></ul>
+              <div class="project-links">
+                <a href="https://calvary67.github.io/chess-duel/">Live app</a>
+                <a href="https://github.com/calvary67/chess-duel">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="browser" href="https://calvary67.github.io/dark-forest/">
+              <span class="browser-bar"><i></i><i></i><i></i></span>
+              <img src="img/game.jpg" alt="Pixel art hero fighting slimes in a forest in the Dark Forest game" width="800" height="500" loading="lazy">
+            </a>
+            <div class="project-body">
+              <h3>Dark Forest: 2D survival game</h3>
+              <p>A pixel-art game where you fight endless waves of enemies and pick heroes and skills. The interface is in Russian. It is drawn on an HTML canvas with plain JavaScript, about 3,400 lines. I also packed it as an Android app.</p>
+              <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Android</li></ul>
+              <div class="project-links">
+                <a href="https://calvary67.github.io/dark-forest/">Play it</a>
+                <a href="https://github.com/calvary67/dark-forest">Code</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How I work ===== -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <h2>How I work on a small business site</h2>
+        <p class="section-intro">Four steps, and you can see the site at every step.</p>
+
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <h3>We talk</h3>
+            <p>You tell me about your business, your customers and what the site must do. I ask questions until everything is clear.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3>We plan the pages</h3>
+            <p>We agree on the pages, texts and photos. If you have no photos, I find free ones with a clear license.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3>I build and show</h3>
+            <p>I send you a live link early, so you can see progress and ask for changes before the end.</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3>We launch</h3>
+            <p>I put the site on your own domain and hosting, and show you how to change simple things yourself.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <h2>About me</h2>
+          <p>Hi, I'm Danabek. I study Computer Engineering at Heriot-Watt University, Aktobe campus, and I'm in my second year.</p>
+          <p>So far I have built websites and small apps for myself and for university. Now I want to build real sites for real clients. I'm new on Upwork, so every project gets my full attention and you always know where it stands.</p>
+        </div>
+        <div class="skills">
+          <h3>What I use</h3>
+          <ul class="tags tags-big">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li>
+            <li>Node.js</li><li>Git and GitHub</li><li>GitHub Pages</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <h2>Need a website for your business?</h2>
+        <p>The best way to reach me is a message on Upwork. I try to answer within one day.</p>
+        <div class="hero-buttons">
+          <a href="https://www.upwork.com/freelancers/~01d4f81f27e2a34866" class="btn btn-main">Message me on Upwork</a>
+          <a href="https://github.com/calvary67" class="btn btn-ghost-light">My GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Danabek Z. Made with HTML, CSS and JavaScript.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
